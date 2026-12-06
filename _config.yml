@@ -153,6 +153,12 @@ social:
   links: # An array of links to social media profiles
 
 
+# Public MapMyVisitors embed. Use the href and src from the Image widget.
+# Leave either URL empty to hide the map.
+visitor_map:
+  stats_url              : "https://mapmyvisitors.com/web/1c9wa"
+  image_url              : "https://mapmyvisitors.com/map.png?d=1Ib_u_utDzBHUUZI9V5h48LnuwjYA_IOOm9iNW4sHjo&cl=ffffff"
+
 # Analytics
 analytics:
   provider               :  "false" # false (default), "google", "google-universal", "google-analytics-4", "custom"

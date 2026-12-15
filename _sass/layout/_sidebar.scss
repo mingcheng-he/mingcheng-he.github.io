@@ -9,7 +9,7 @@
 @include breakpoint($large) {
   #main:has(> .sidebar) {
     display: grid;
-    grid-template-columns: minmax(18rem, max-content) minmax(0, 1fr);
+    grid-template-columns: minmax(16rem, max-content) minmax(0, 1fr);
     column-gap: 2rem;
     align-items: start;
     max-width: $x-large;
@@ -111,7 +111,7 @@
   }
 
   img {
-    max-width: 210px;
+    max-width: 186px;
     border-radius: 10%; // 50%
 
     @include breakpoint($large) {
